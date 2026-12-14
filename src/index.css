@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-black font-sans text-white antialiased; }
+section { @apply scroll-mt-16; }
+:focus-visible { @apply outline outline-2 outline-offset-2 outline-white; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@layer components {
+  .wrap { @apply mx-auto max-w-6xl px-5; }
+  .h2 { @apply text-3xl font-black uppercase leading-tight md:text-5xl; }
+  .btn { @apply inline-block rounded-md bg-volt px-6 py-3 text-center font-extrabold text-black transition hover:-translate-y-0.5 hover:bg-white; }
+  .btn-line { @apply inline-block rounded-md border-2 border-white px-6 py-3 text-center font-extrabold transition hover:border-volt hover:text-volt; }
+  .field { @apply w-full rounded-md border border-white/20 bg-black p-3 focus:border-volt; }
+}
